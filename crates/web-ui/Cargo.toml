@@ -1,0 +1,24 @@
+[package]
+name = "web-ui"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# Internal crates
+git-core = { path = "../git-core" }
+
+# Workspace dependencies
+leptos = { workspace = true }
+leptos_meta = { workspace = true }
+leptos_router = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+# Web-specific
+console_error_panic_hook = "0.1"
+wasm-bindgen = "0.2"

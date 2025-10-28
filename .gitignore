@@ -1,0 +1,30 @@
+# Rust
+/target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Application
+/repos/
+*.db
+*.sqlite
+.env
+.env.local
+
+# Logs
+*.log
+
+# Build artifacts
+dist/
+pkg/
