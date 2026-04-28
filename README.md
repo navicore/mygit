@@ -1,3 +1,8 @@
+<!-- ghmig:moved -->
+> **This repository has moved to [https://git.navicore.tech/navicore/mygit](https://git.navicore.tech/navicore/mygit).**
+>
+> The GitHub copy is archived and no longer maintained.
+
 # MyGit
 
 Self-hosted Git platform with bidirectional GitHub synchronization, built with Rust and Leptos.
